@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 530" width="100%" height="100%"
-     data-activity-hash="cb2ea41e12f44ac6" data-generated-at="2026-12-06 10:37 UTC">
-  <!-- activity-hash: cb2ea41e12f44ac6 -->
+     data-activity-hash="b5ad1ec292cc37cc" data-generated-at="2026-12-06 18:56 UTC">
+  <!-- activity-hash: b5ad1ec292cc37cc -->
   <defs>
     <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16" />
@@ -37,17 +37,17 @@
     <!-- Total Card -->
     <rect x="0" y="0" width="120" height="48" rx="6" class="stat-box" />
     <text x="60" y="18" fill="#8b949e" font-size="9.5" font-weight="600" letter-spacing="0.5" text-anchor="middle" class="sans">14-DAY TOTAL</text>
-    <text x="60" y="38" fill="#e6edf3" font-size="14" font-weight="600" text-anchor="middle" class="sans">26h</text>
+    <text x="60" y="38" fill="#e6edf3" font-size="14" font-weight="600" text-anchor="middle" class="sans">25h 05m</text>
 
     <!-- Daily Average Card -->
     <rect x="132" y="0" width="120" height="48" rx="6" class="stat-box" />
     <text x="192" y="18" fill="#8b949e" font-size="9.5" font-weight="600" letter-spacing="0.5" text-anchor="middle" class="sans">DAILY AVERAGE</text>
-    <text x="192" y="38" fill="#58a6ff" font-size="14" font-weight="600" text-anchor="middle" class="sans">1h 51m</text>
+    <text x="192" y="38" fill="#58a6ff" font-size="14" font-weight="600" text-anchor="middle" class="sans">1h 47m</text>
 
     <!-- Today Card -->
     <rect x="264" y="0" width="120" height="48" rx="6" class="stat-box" />
     <text x="324" y="18" fill="#8b949e" font-size="9.5" font-weight="600" letter-spacing="0.5" text-anchor="middle" class="sans">TODAY</text>
-    <text x="324" y="38" fill="#58a6ff" font-size="14" font-weight="600" text-anchor="middle" class="sans">2h 44m</text>
+    <text x="324" y="38" fill="#58a6ff" font-size="14" font-weight="600" text-anchor="middle" class="sans">0m</text>
   </g>
 
   <!-- Divider Line -->
@@ -68,87 +68,87 @@
   </g>
 
   <!-- Area Fill -->
-  <path d="M 60.0 265.0 L 60.0 245.8 C 69.6 244.4, 98.5 234.7, 117.7 237.4 C 136.9 240.1, 156.2 258.7, 175.4 261.8 C 194.6 264.9, 213.8 255.3, 233.1 255.8 C 252.3 256.3, 271.5 265.0, 290.8 265.0 C 310.0 252.9, 329.2 198.9, 348.5 183.2 C 367.7 167.5, 386.9 157.9, 406.2 170.8 C 425.4 183.7, 444.6 255.6, 463.8 260.6 C 483.1 265.0, 502.3 209.3, 521.5 200.8 C 540.8 192.3, 560.0 203.5, 579.2 209.8 C 598.5 216.1, 617.7 233.4, 636.9 238.4 C 656.2 243.4, 675.4 244.4, 694.6 239.8 C 713.8 235.2, 733.1 215.5, 752.3 210.6 C 771.5 205.7, 800.4 210.3, 810.0 210.2 L 810.0 265.0 Z" fill="url(#areaGrad)" />
+  <path d="M 60.0 265.0 L 60.0 237.4 C 69.6 241.5, 98.5 258.7, 117.7 261.8 C 136.9 264.9, 156.2 255.3, 175.4 255.8 C 194.6 256.3, 213.8 265.0, 233.1 265.0 C 252.3 252.9, 271.5 198.9, 290.8 183.2 C 310.0 167.5, 329.2 157.9, 348.5 170.8 C 367.7 183.7, 386.9 255.6, 406.2 260.6 C 425.4 265.0, 444.6 209.3, 463.8 200.8 C 483.1 192.3, 502.3 203.5, 521.5 209.8 C 540.8 216.1, 560.0 233.4, 579.2 238.4 C 598.5 243.4, 617.7 244.4, 636.9 239.8 C 656.2 235.2, 675.4 215.7, 694.6 210.6 C 713.8 205.5, 733.1 200.1, 752.3 209.2 C 771.5 218.3, 800.4 255.7, 810.0 265.0 L 810.0 265.0 Z" fill="url(#areaGrad)" />
 
   <!-- Smooth Activity Line -->
-  <path d="M 60.0 245.8 C 69.6 244.4, 98.5 234.7, 117.7 237.4 C 136.9 240.1, 156.2 258.7, 175.4 261.8 C 194.6 264.9, 213.8 255.3, 233.1 255.8 C 252.3 256.3, 271.5 265.0, 290.8 265.0 C 310.0 252.9, 329.2 198.9, 348.5 183.2 C 367.7 167.5, 386.9 157.9, 406.2 170.8 C 425.4 183.7, 444.6 255.6, 463.8 260.6 C 483.1 265.0, 502.3 209.3, 521.5 200.8 C 540.8 192.3, 560.0 203.5, 579.2 209.8 C 598.5 216.1, 617.7 233.4, 636.9 238.4 C 656.2 243.4, 675.4 244.4, 694.6 239.8 C 713.8 235.2, 733.1 215.5, 752.3 210.6 C 771.5 205.7, 800.4 210.3, 810.0 210.2" fill="none" stroke="#58a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 60.0 237.4 C 69.6 241.5, 98.5 258.7, 117.7 261.8 C 136.9 264.9, 156.2 255.3, 175.4 255.8 C 194.6 256.3, 213.8 265.0, 233.1 265.0 C 252.3 252.9, 271.5 198.9, 290.8 183.2 C 310.0 167.5, 329.2 157.9, 348.5 170.8 C 367.7 183.7, 386.9 255.6, 406.2 260.6 C 425.4 265.0, 444.6 209.3, 463.8 200.8 C 483.1 192.3, 502.3 203.5, 521.5 209.8 C 540.8 216.1, 560.0 233.4, 579.2 238.4 C 598.5 243.4, 617.7 244.4, 636.9 239.8 C 656.2 235.2, 675.4 215.7, 694.6 210.6 C 713.8 205.5, 733.1 200.1, 752.3 209.2 C 771.5 218.3, 800.4 255.7, 810.0 265.0" fill="none" stroke="#58a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
 
   <!-- Data Dots with Tooltips -->
   <g id="data-dots">
     <g class="data-dot" tabindex="0">
-      <circle cx="60.0" cy="245.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
-      <title>2026-11-23: 57m (0.96 hrs)</title>
-    </g>
-    <g class="data-dot" tabindex="0">
-      <circle cx="117.7" cy="237.4" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="60.0" cy="237.4" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-24: 1h 22m (1.38 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="175.4" cy="261.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="117.7" cy="261.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-25: 9m (0.16 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="233.1" cy="255.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="175.4" cy="255.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-26: 27m (0.46 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="290.8" cy="265.0" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="233.1" cy="265.0" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-27: 0m (0.00 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="348.5" cy="183.2" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="290.8" cy="183.2" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-28: 4h 05m (4.09 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="406.2" cy="170.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="348.5" cy="170.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-29: 4h 42m (4.71 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="463.8" cy="260.6" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="406.2" cy="260.6" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-11-30: 13m (0.22 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="521.5" cy="200.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="463.8" cy="200.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-12-01: 3h 12m (3.21 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="579.2" cy="209.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="521.5" cy="209.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-12-02: 2h 45m (2.76 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="636.9" cy="238.4" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="579.2" cy="238.4" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-12-03: 1h 20m (1.33 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="694.6" cy="239.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="636.9" cy="239.8" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-12-04: 1h 15m (1.26 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="752.3" cy="210.6" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <circle cx="694.6" cy="210.6" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
       <title>2026-12-05: 2h 43m (2.72 hrs)</title>
     </g>
     <g class="data-dot" tabindex="0">
-      <circle cx="810.0" cy="210.2" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
-      <title>2026-12-06: 2h 44m (2.74 hrs)</title>
+      <circle cx="752.3" cy="209.2" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <title>2026-12-06: 2h 47m (2.79 hrs)</title>
+    </g>
+    <g class="data-dot" tabindex="0">
+      <circle cx="810.0" cy="265.0" r="3" fill="#0D1117" stroke="#58a6ff" stroke-width="1.8" />
+      <title>2026-12-07: 0m (0.00 hrs)</title>
     </g>
   </g>
 
   <!-- X-Axis Date Labels -->
   <g id="x-axis-labels">
-    <text x="60.0" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 23</text>
-    <text x="117.7" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 24</text>
-    <text x="175.4" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 25</text>
-    <text x="233.1" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 26</text>
-    <text x="290.8" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 27</text>
-    <text x="348.5" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 28</text>
-    <text x="406.2" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 29</text>
-    <text x="463.8" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 30</text>
-    <text x="521.5" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 01</text>
-    <text x="579.2" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 02</text>
-    <text x="636.9" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 03</text>
-    <text x="694.6" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 04</text>
-    <text x="752.3" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 05</text>
-    <text x="810.0" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 06</text>
+    <text x="60.0" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 24</text>
+    <text x="117.7" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 25</text>
+    <text x="175.4" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 26</text>
+    <text x="233.1" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 27</text>
+    <text x="290.8" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 28</text>
+    <text x="348.5" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 29</text>
+    <text x="406.2" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Nov 30</text>
+    <text x="463.8" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 01</text>
+    <text x="521.5" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 02</text>
+    <text x="579.2" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 03</text>
+    <text x="636.9" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 04</text>
+    <text x="694.6" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 05</text>
+    <text x="752.3" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 06</text>
+    <text x="810.0" y="283" fill="#8b949e" font-size="9.5" font-weight="400" text-anchor="middle" class="sans">Dec 07</text>
   </g>
 
   <!-- Middle Divider Line -->
@@ -196,12 +196,12 @@
   <!-- ==================== ALL-TIME CODING HOURS FOOTER ==================== -->
   <g id="footer-all-time" transform="translate(60, 474)">
     <text x="0" y="13" fill="#8b949e" font-size="10" font-weight="600" letter-spacing="0.5" class="sans">TOTAL CODING TIME</text>
-    <text x="0" y="36" fill="#58a6ff" font-size="18" font-weight="600" class="sans">197h 41m</text>
+    <text x="0" y="36" fill="#58a6ff" font-size="18" font-weight="600" class="sans">194h 57m</text>
   </g>
 
   <!-- Footer Metadata -->
   <g id="footer-meta" transform="translate(810, 474)">
     <text x="0" y="13" fill="#8b949e" font-size="10" font-weight="500" text-anchor="end" class="sans">@rtomswastaken</text>
-    <text x="0" y="34" fill="#484f58" font-size="9.5" text-anchor="end" class="sans">UPDATED 2026-12-06 10:37 UTC</text>
+    <text x="0" y="34" fill="#484f58" font-size="9.5" text-anchor="end" class="sans">UPDATED 2026-12-06 18:56 UTC</text>
   </g>
 </svg>
